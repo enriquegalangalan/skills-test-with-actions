@@ -70,6 +70,7 @@ def test_get_nth_fibonacci_negative():
         get_nth_fibonacci(-1)
 
 
+
 @pytest.mark.parametrize(
     ("n", "expected"),
     [
